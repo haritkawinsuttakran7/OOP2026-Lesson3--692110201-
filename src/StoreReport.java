@@ -2,7 +2,7 @@
 // TODO Task 5: fix it. Follow the rules in the comments.
 // Do not add static just to make an error go away.
 public class StoreReport {
-    static String storeName;                    // must stay an instance field
+    String storeName;                    // must stay an instance field
     static int reportsPrinted = 0;       // must stay static
 
     StoreReport(String storeName) {
@@ -18,13 +18,13 @@ public class StoreReport {
         System.out.println("Reports printed: " + reportsPrinted);
     }
 
-    int getReportsPrinted() {     // must stay static
+    static int getReportsPrinted() {     // must stay static
         return reportsPrinted;
     }
 
     public static void main(String[] args) {
         StoreReport r = new StoreReport("Campus Store");
         r.printHeader();
-        r.printFooter();
+        StoreReport.printFooter();
     }
 }
