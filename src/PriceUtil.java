@@ -20,6 +20,6 @@ public class PriceUtil {
     }
     //  4. static String toBaht(double amount)          String.format("%.2f THB", amount)
     static String toBaht (double amount) {
-        return String.format("2%f THB", amount);
+        return String.format("%.2f THB", amount);
     }
 }
